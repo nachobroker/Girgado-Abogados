@@ -1,0 +1,15 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+img{max-width:100%}
+.site-header a,.site-footer a{color:#fff;text-decoration:none}
+.site-header a:hover,.site-footer a:hover{color:#F0A06A!important}
+button{cursor:pointer}
+@media (max-width:720px){
+  h1{font-size:40px!important}
+  h2{font-size:32px!important}
+  .site-header{justify-content:center!important;text-align:center}
+  .site-header nav{justify-content:center}
+  form [style*="grid-template-columns: repeat(2"]{grid-template-columns:1fr!important}
+  [style*="column-count: 2"]{column-count:1!important}
+}
