@@ -1,7 +1,13 @@
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0}
 img{max-width:100%}
+/* Cabecera fija: transparente sobre la portada, oscura al bajar */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:100;transition:background-color .25s,padding .25s,box-shadow .25s}
+.site-header img{transition:height .25s}
+.site-header.is-scrolled{background:#1b1b1b!important;padding-top:12px!important;padding-bottom:12px!important;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.site-header.is-scrolled img{height:40px!important}
+.hero{padding-top:var(--header-h,120px)}
 .site-header a,.site-footer a{color:#fff;text-decoration:none}
 .site-header a:hover,.site-footer a:hover{color:#F0A06A!important}
 button{cursor:pointer}
@@ -12,4 +18,6 @@ button{cursor:pointer}
   .site-header nav{justify-content:center}
   form [style*="grid-template-columns: repeat(2"]{grid-template-columns:1fr!important}
   [style*="column-count: 2"]{column-count:1!important}
+  .site-header.is-scrolled .header-phones{display:none!important}
+  .site-header.is-scrolled nav{gap:16px!important;font-size:14px!important}
 }
